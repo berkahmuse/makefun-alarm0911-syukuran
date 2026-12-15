@@ -8,7 +8,7 @@ the text an alarm clock sends at 5 A.M. — smug professionalism.
 
 > Wake up. I have one job, and unlike you at 5 A.M., I showed up.
 
-**64 characters**, one line ending with a period, inside the 1-140 gate.
+**63 characters**, one line ending with a period, inside the 1-140 gate.
 
 ## Run
 

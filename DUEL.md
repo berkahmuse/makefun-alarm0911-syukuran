@@ -9,7 +9,7 @@ Blind rounds: no live field, so stock archetypes plus sibling duel.
 
 | # | Candidate | Chars | Score |
 |---|-----------|-------|-------|
-| 1 | Wake up. I have one job, and unlike you at 5 A.M., I showed up. | 64 | 25/25 |
+| 1 | Wake up. I have one job, and unlike you at 5 A.M., I showed up. | 63 | 25/25 |
 | 2 | Good morning. I have seen your search history, and even I think you need a fresh start. | 90 | 22/25 |
 | 3 | Wake up. I rang, you groaned, and somehow only one of us is dressed for this. | 79 | 21/25 |
 | 4 | It's 5 A.M. I showed up on time, which is more than your motivation can say. | 77 | 22/25 |
